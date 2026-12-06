@@ -1,0 +1,11 @@
+{
+  "geode": "6.0.0",
+  "gd": {
+    "android": "2.2091"
+  },
+  "id": "lucio.fps",
+  "name": "LucioFPS",
+  "version": "1.0.0",
+  "developer": "Lucio",
+  "description": "Ultra Low graphics optimization for Geometry Dash."
+}
